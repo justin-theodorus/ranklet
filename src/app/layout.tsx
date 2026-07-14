@@ -24,9 +24,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+        <nav className="w-full flex justify-center py-4 border-b mb-8">
+          <a href="/" className="mx-4 font-semibold">Home</a>
+          <a href="/ranking" className="mx-4 font-semibold">Ranking Editor</a>
+        </nav>
         {children}
       </body>
     </html>

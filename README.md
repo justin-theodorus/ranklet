@@ -1,33 +1,9 @@
-# Ranklet
-
+# ranklet
 Tunable, auditable recommendation rankings for small platforms.
 
-## Tech Stack
+## User-Customizable Ranking Algorithms
 
-- [Next.js](https://nextjs.org) - React framework
-- [Shadcn UI](https://ui.shadcn.com/) - Component library
-- [Tailwind CSS](https://tailwindcss.com) - Styling
-- [TypeScript](https://www.typescriptlang.org/) - Type safety
+You can experiment with and define your own ranking algorithms via the [Ranking Algorithm Editor](./src/app/ranking.tsx) web UI. 
 
-## Getting Started
-
-1. Install dependencies:
-
-```bash
-npm install
-```
-
-2. Start the development server:
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
-
-## Project Structure
-
-- `src/app/page.tsx` - Main page
-- `src/app/layout.tsx` - Root layout
-- `src/components/ui/` - Shadcn UI components
-- `src/lib/utils.ts` - Utility functions
+- **Try it:** Visit `/ranking` in your running dev server.
+- **Features:** Add, edit, and remove ranking formulas interactively.
